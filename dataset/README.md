@@ -16,7 +16,8 @@ This folder holds everything needed to check the numbers in the abstract: the pr
 | `analysis.py` | Reproduces every reported number and redraws Figure 1. |
 | `results.txt` | Output of `analysis.py`. |
 | `figure1.png` | Figure 1 of the abstract. |
-| `second_coder_kappa.py` | For human double coding, which has not been done yet. Compares `coded_dataset.csv` with a second coder's filled sheet (a CSV with one row per screen and the seven category columns, passed as an argument) and prints Cohen's kappa per category and the disagreements. |
+| `second_coder_kappa.py` | For human double coding. Compares `coded_dataset.csv` with a second coder's filled sheet (a CSV with one row per screen and the seven category columns, passed as an argument) and prints Cohen's kappa per category and the disagreements. Run as `python -X utf8 second_coder_kappa.py second_coder_sheet.csv`. |
+| `second_coder_sheet.csv` | The second human coder's codes for all 60 screens (received 9 December 2026). This coder worked from the written rules but had seen existing codes, so the coding was not blind. The evidence column is empty: the coder supplied 0/1 codes only. |
 
 Screenshots are in the task folders one level up (`e-commerce`, `online-store`, `signup-page`, `cookies`, `cancel-screen`). The `screenshot_file` column of `coded_dataset.csv` gives the file for each screen.
 
@@ -30,7 +31,7 @@ Three tools (Google Stitch, Uizard, Visily) by five tasks by four runs gives 60 
 
 Coding is binary and non-exclusive. A code of 1 means the screen has a component that matches the decision rule. It does not show that a user would be misled or that any law is breached.
 
-The primary codes are the first author's coding sheet saved on 20 September 2026. The first author checked in full a first pass by a language model (Claude) and retained its codes, so anchoring on that first pass cannot be excluded. No second human coder has taken part yet, so there is no inter-rater reliability figure. A second human coder, blind to these codes, is to code all 60 screens before the full paper. The language-model re-coding comes from the same model family as the first pass. It is a secondary check that the rules can be applied consistently and does not replace human double coding.
+The primary codes are the first author's coding sheet saved on 20 September 2026. The first author checked in full a first pass by a language model (Claude) and retained its codes, so anchoring on that first pass cannot be excluded. A second human coder has coded all 60 screens from the written rules (`second_coder_sheet.csv`). This coder had seen existing codes, so the coding was not blind and the agreement may be overstated: 405 of 420 decisions match (kappa .89; sneaking .88, urgency 1.00, misdirection .80, social proof 1.00, scarcity .78, obstruction 1.00, forced action .41), and 58 of 60 screens match on the any-pattern outcome (kappa .89). The 15 disagreements have not been resolved, so every reported result uses the primary codes. A coding by a person who has not seen any existing codes is still to be done before the full paper. The language-model re-coding comes from the same model family as the first pass. It is a secondary check that the rules can be applied consistently and does not replace human double coding.
 
 ## Main results (from `results.txt`)
 
