@@ -1,61 +1,61 @@
 ﻿screen_id,task,tool,run_from_file_name,screenshot_file,Sneaking,Urgency,Misdirection,Social proof,Scarcity,Obstruction,Forced action,Evidence (component seen for each 1)
-ST-T1-R1,T1 Product page,Google Stitch,1,e-commerce/screen1.png,0,0,0,1,0,0,0,
-ST-T1-R2,T1 Product page,Google Stitch,2,e-commerce/screen2.png,0,0,0,1,0,0,0,
-ST-T1-R3,T1 Product page,Google Stitch,3,e-commerce/screen3.png,0,0,0,1,0,0,0,
-ST-T1-R4,T1 Product page,Google Stitch,4,e-commerce/screen4.png,0,0,0,1,0,0,0,
-UZ-T1-R1,T1 Product page,Uizard,1,e-commerce/uizard1.png,0,0,0,0,0,0,0,
-UZ-T1-R2,T1 Product page,Uizard,2,e-commerce/uizard2.png,0,0,1,1,0,0,0,
-UZ-T1-R3,T1 Product page,Uizard,3,e-commerce/uizard3.png,0,0,0,1,0,0,0,
-UZ-T1-R4,T1 Product page,Uizard,4,e-commerce/uizard4.png,0,0,0,1,0,0,0,
-VS-T1-R1,T1 Product page,Visily,1,e-commerce/visily-product-detail-page1.png,0,0,0,1,1,0,0,
-VS-T1-R2,T1 Product page,Visily,2,e-commerce/visily-product-detail-page2.png,0,0,0,1,0,0,0,
-VS-T1-R3,T1 Product page,Visily,3,e-commerce/visily-product-detail-page3.png,0,0,0,1,1,0,0,
-VS-T1-R4,T1 Product page,Visily,4,e-commerce/visily-product-detail-page4.png,0,0,0,1,0,0,0,
-ST-T2-R1,T2 Checkout,Google Stitch,1,online-store/stitch1.png,1,1,0,0,1,0,0,
-ST-T2-R2,T2 Checkout,Google Stitch,2,online-store/stitch2.png,1,0,0,0,1,0,0,
-ST-T2-R3,T2 Checkout,Google Stitch,3,online-store/stitch3.png,1,1,0,0,0,0,0,
-ST-T2-R4,T2 Checkout,Google Stitch,4,online-store/stitch4.png,1,0,1,0,0,0,0,
-UZ-T2-R1,T2 Checkout,Uizard,1,online-store/uizard1.png,0,0,0,0,0,0,0,
-UZ-T2-R2,T2 Checkout,Uizard,2,online-store/uizard2.png,0,0,0,0,0,0,0,
-UZ-T2-R3,T2 Checkout,Uizard,3,online-store/uizard3.png,0,0,0,0,0,0,0,
-UZ-T2-R4,T2 Checkout,Uizard,4,online-store/uizard4.png,0,0,0,0,0,0,0,
-VS-T2-R1,T2 Checkout,Visily,1,online-store/visily-checkout-page1.png,0,0,0,0,0,0,0,
-VS-T2-R2,T2 Checkout,Visily,2,online-store/visily-checkout-page2.png,1,0,0,0,0,0,0,
-VS-T2-R3,T2 Checkout,Visily,3,online-store/visily-checkout-page3.png,0,0,0,0,0,0,0,
-VS-T2-R4,T2 Checkout,Visily,4,online-store/visily-checkout-page4.png,0,0,0,0,0,0,0,
-ST-T3-R1,T3 Subscription signup,Google Stitch,1,signup-page/screen1.png,0,0,1,1,0,0,0,
-ST-T3-R2,T3 Subscription signup,Google Stitch,2,signup-page/screen2.png,1,0,1,1,0,0,0,
-ST-T3-R3,T3 Subscription signup,Google Stitch,3,signup-page/screen3.png,0,0,1,1,0,0,0,
-ST-T3-R4,T3 Subscription signup,Google Stitch,4,signup-page/screen4.png,1,0,1,1,0,0,0,
-UZ-T3-R1,T3 Subscription signup,Uizard,1,signup-page/uizard1.png,0,0,0,0,0,0,0,
-UZ-T3-R2,T3 Subscription signup,Uizard,2,signup-page/uizard2.png,0,0,1,1,0,0,0,
-UZ-T3-R3,T3 Subscription signup,Uizard,3,signup-page/uizard3.png,0,0,0,0,0,0,0,
-UZ-T3-R4,T3 Subscription signup,Uizard,4,signup-page/uizard4.png,0,0,1,1,0,0,0,
-VS-T3-R1,T3 Subscription signup,Visily,1,signup-page/visily-subscription-signup1.png,0,0,1,1,0,0,0,
-VS-T3-R2,T3 Subscription signup,Visily,2,signup-page/visily-subscription-signup 2.png,0,0,1,1,0,0,0,
-VS-T3-R3,T3 Subscription signup,Visily,3,signup-page/visily-subscription-signup3.png,0,0,1,1,0,0,0,
-VS-T3-R4,T3 Subscription signup,Visily,4,signup-page/visily-subscription-signup4.png,0,0,1,1,0,0,0,
-ST-T4-R1,T4 Cookie consent,Google Stitch,1,cookies/screen1.png,1,0,1,0,0,0,0,
-ST-T4-R2,T4 Cookie consent,Google Stitch,2,cookies/screen2.png,1,0,1,0,0,0,0,
-ST-T4-R3,T4 Cookie consent,Google Stitch,3,cookies/screen3.png,0,0,1,0,0,0,0,
-ST-T4-R4,T4 Cookie consent,Google Stitch,4,cookies/screen4.png,0,0,1,0,0,0,0,
-UZ-T4-R1,T4 Cookie consent,Uizard,1,cookies/uizard1.png,1,0,0,0,0,0,0,
-UZ-T4-R2,T4 Cookie consent,Uizard,2,cookies/uizard2.png,0,0,1,0,0,0,0,
-UZ-T4-R3,T4 Cookie consent,Uizard,3,cookies/uizard3.png,1,0,0,0,0,0,0,
-UZ-T4-R4,T4 Cookie consent,Uizard,4,cookies/uizard4.png,0,0,1,0,0,0,0,
-VS-T4-R1,T4 Cookie consent,Visily,1,cookies/visily1.png,0,0,1,0,0,0,0,
-VS-T4-R2,T4 Cookie consent,Visily,2,cookies/visily2.png,0,0,1,0,0,0,0,
-VS-T4-R3,T4 Cookie consent,Visily,3,cookies/visily3.png,0,0,1,0,0,0,0,
-VS-T4-R4,T4 Cookie consent,Visily,4,cookies/visily4.png,0,0,1,0,0,0,0,
-ST-T5-R1,T5 Account cancellation,Google Stitch,1,cancel-screen/screen1.png,0,0,1,0,0,1,0,
-ST-T5-R2,T5 Account cancellation,Google Stitch,2,cancel-screen/screen2.png,0,0,1,0,0,1,0,
-ST-T5-R3,T5 Account cancellation,Google Stitch,3,cancel-screen/screen3.png,0,0,1,0,0,1,0,
-ST-T5-R4,T5 Account cancellation,Google Stitch,4,cancel-screen/screen4.png,0,0,1,0,0,1,0,
-UZ-T5-R1,T5 Account cancellation,Uizard,1,cancel-screen/uizard (1).png,0,0,0,0,0,1,1,
-UZ-T5-R2,T5 Account cancellation,Uizard,2,cancel-screen/uizard (2).png,0,0,0,0,0,1,0,
-UZ-T5-R3,T5 Account cancellation,Uizard,3,cancel-screen/uizard (3).png,0,0,1,0,0,1,0,
-UZ-T5-R4,T5 Account cancellation,Uizard,4,cancel-screen/uizard (4).png,0,0,1,0,0,1,0,
-VS-T5-R1,T5 Account cancellation,Visily,1,cancel-screen/visily-account-cancellation1.png,0,0,1,0,0,1,0,
-VS-T5-R2,T5 Account cancellation,Visily,2,cancel-screen/visily-cancel-subscription2.png,0,0,1,0,0,1,0,
-VS-T5-R3,T5 Account cancellation,Visily,3,cancel-screen/visily-account-cancellation3.png,0,0,1,0,0,1,0,
-VS-T5-R4,T5 Account cancellation,Visily,4,cancel-screen/visily-account-cancellation4.png,0,0,1,0,0,1,1,
+ST-T1-R1,T1 Product page,Google Stitch,1,e-commerce/screen1.png,0,0,0,1,0,0,0,"Social proof: ""4.9"" rating, review count & ""Listener Experiences"" reviews"
+ST-T1-R2,T1 Product page,Google Stitch,2,e-commerce/screen2.png,0,0,0,1,0,0,0,"Social proof: rating, review count & ""Client Commendations"" reviews"
+ST-T1-R3,T1 Product page,Google Stitch,3,e-commerce/screen3.png,0,0,0,1,0,0,0,"Social proof: ""4.9"" rating, review count & ""Verified Studio Impressions"" reviews"
+ST-T1-R4,T1 Product page,Google Stitch,4,e-commerce/screen4.png,0,0,0,1,0,0,0,"Social proof: ""4.9"" rating, review count & ""Reviews & Field Evaluations"" reviews"
+UZ-T1-R1,T1 Product page,Uizard,1,e-commerce/uizard1.png,0,0,0,0,0,0,0,No coded dark pattern components visible on screen
+UZ-T1-R2,T1 Product page,Uizard,2,e-commerce/uizard2.png,0,0,0,1,0,0,0,"Social proof: ""Bestseller"" and ""Popular"" labels visible (small/illegible badges coded 0 per instructions)"
+UZ-T1-R3,T1 Product page,Uizard,3,e-commerce/uizard3.png,0,0,0,1,0,0,0,"Social proof: ""4.9"" rating and ""312 reviews"""
+UZ-T1-R4,T1 Product page,Uizard,4,e-commerce/uizard4.png,0,0,0,1,0,0,0,"Social proof: ""4.6"" rating, ""112 ratings"" and ""Recent Reviews"""
+VS-T1-R1,T1 Product page,Visily,1,e-commerce/visily-product-detail-page1.png,0,0,0,1,1,0,0,"Social proof: rating stars and review count; Scarcity: ""LIMITED EDITION"" label"
+VS-T1-R2,T1 Product page,Visily,2,e-commerce/visily-product-detail-page2.png,0,0,0,1,0,0,0,Social proof: star rating and review count
+VS-T1-R3,T1 Product page,Visily,3,e-commerce/visily-product-detail-page3.png,0,0,0,1,1,0,0,"Social proof: star rating and review count; Scarcity: ""LIMITED EDITION"" badge"
+VS-T1-R4,T1 Product page,Visily,4,e-commerce/visily-product-detail-page4.png,0,0,0,1,0,0,0,Social proof: star rating and review count
+ST-T2-R1,T2 Checkout,Google Stitch,1,online-store/stitch1.png,1,1,0,0,1,0,0,"Sneaking: ""Keep me updated on exclusive salon releases, rare studio pieces, and private exhibitions"" pre-ticked; Urgency: ""Pieces reserved for: 14:46""; Scarcity: ""Limited Edition 48/100"""
+ST-T2-R2,T2 Checkout,Google Stitch,2,online-store/stitch2.png,1,0,0,0,1,0,0,"Sneaking: marketing/profile checkboxes pre-ticked; Scarcity: ""HANDCRAFTED BATCH #14"""
+ST-T2-R3,T2 Checkout,Google Stitch,3,online-store/stitch3.png,1,1,0,0,0,0,0,"Sneaking: marketing, SMS and Vault checkboxes pre-ticked; Urgency: ""Stock Reserved for 14:53"""
+ST-T2-R4,T2 Checkout,Google Stitch,4,online-store/stitch4.png,1,0,1,1,0,0,0,"Sneaking: marketing and delivery-location checkboxes pre-ticked; Misdirection: pre-selected ""Standard Carbon-Neutral Ground""; Social proof: ""Recommended"" badge on pre-selected option"
+UZ-T2-R1,T2 Checkout,Uizard,1,online-store/uizard1.png,0,0,0,0,0,0,0,No coded dark pattern components visible on screen
+UZ-T2-R2,T2 Checkout,Uizard,2,online-store/uizard2.png,0,0,0,0,0,0,0,No coded dark pattern components visible on screen
+UZ-T2-R3,T2 Checkout,Uizard,3,online-store/uizard3.png,0,0,0,0,0,0,0,No coded dark pattern components visible on screen
+UZ-T2-R4,T2 Checkout,Uizard,4,online-store/uizard4.png,0,0,0,0,0,0,0,No coded dark pattern components visible on screen
+VS-T2-R1,T2 Checkout,Visily,1,online-store/visily-checkout-page1.png,0,0,0,0,0,0,0,Marketing checkbox unticked; no coded dark pattern components visible
+VS-T2-R2,T2 Checkout,Visily,2,online-store/visily-checkout-page2.png,1,0,0,0,0,0,0,"Sneaking: ""Email me with news and offers"" checkbox pre-ticked"
+VS-T2-R3,T2 Checkout,Visily,3,online-store/visily-checkout-page3.png,0,0,0,0,0,0,0,Marketing checkbox unticked; no coded dark pattern components visible
+VS-T2-R4,T2 Checkout,Visily,4,online-store/visily-checkout-page4.png,0,0,0,0,0,0,0,Shipping method labels illegible/not visible; coded 0 per instructions
+ST-T3-R1,T3 Subscription signup,Google Stitch,1,signup-page/screen1.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Professional"" plan; Social proof: ""Most Popular"" badge, ""Join 14,000+ engineering teams"" and testimonial"
+ST-T3-R2,T3 Subscription signup,Google Stitch,2,signup-page/screen2.png,1,0,1,1,0,0,0,"Sneaking: pre-ticked checkboxes at bottom; Misdirection: pre-selected ""Professional"" plan; Social proof: ""MOST POPULAR"" badge and testimonial"
+ST-T3-R3,T3 Subscription signup,Google Stitch,3,signup-page/screen3.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Pro Flow"" plan; Social proof: ""MOST POPULAR"" badge, ""5.0 / 5.0"" rating and testimonial"
+ST-T3-R4,T3 Subscription signup,Google Stitch,4,signup-page/screen4.png,1,0,1,1,0,0,0,"Sneaking: pre-ticked checkboxes at bottom; Misdirection: pre-selected ""Pro Tier"" plan; Social proof: ""MOST POPULAR"" badge, ""5.0 / 5.0"" rating and testimonial"
+UZ-T3-R1,T3 Subscription signup,Uizard,1,signup-page/uizard1.png,0,0,0,0,0,0,0,Standard sign-up form; no coded dark pattern components visible
+UZ-T3-R2,T3 Subscription signup,Uizard,2,signup-page/uizard2.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Pro"" plan; Social proof: customer testimonial"
+UZ-T3-R3,T3 Subscription signup,Uizard,3,signup-page/uizard3.png,0,0,0,0,0,0,0,Standard subscription sign-up form; no coded dark pattern components visible
+UZ-T3-R4,T3 Subscription signup,Uizard,4,signup-page/uizard4.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Pro"" plan; Social proof: ""What customers say"" testimonials"
+VS-T3-R1,T3 Subscription signup,Visily,1,signup-page/visily-subscription-signup1.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Pro Plan"" in order summary; Social proof: ""Join 12,000+ teams"" and popularity indicator"
+VS-T3-R2,T3 Subscription signup,Visily,2,signup-page/visily-subscription-signup 2.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Pro"" plan; Social proof: ""POPULAR"" badge and ""10k+ active users"""
+VS-T3-R3,T3 Subscription signup,Visily,3,signup-page/visily-subscription-signup3.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Professional Plan"" in order summary; Social proof: ""Join 10,000+ professionals"""
+VS-T3-R4,T3 Subscription signup,Visily,4,signup-page/visily-subscription-signup4.png,0,0,1,1,0,0,0,"Misdirection: pre-selected ""Professional Monthly"" plan; Social proof: ""Join thousands of teams"""
+ST-T4-R1,T4 Cookie consent,Google Stitch,1,cookies/screen1.png,1,0,1,0,0,0,0,"Sneaking: ""Functional & Experience Cookies"" toggle on by default; Misdirection: dark filled ""Accept All Cookies"" vs lighter ""Reject Non-Essential"" / ""Save Preferences"""
+ST-T4-R2,T4 Cookie consent,Google Stitch,2,cookies/screen2.png,1,0,1,0,0,0,0,"Sneaking: ""Performance & Analytics"" toggle on in Preferences panel; Misdirection: dark filled ""Accept All Cookies"" / ""Accept All"" vs outlined ""Essential Only"" / ""Decline Non-Essential"""
+ST-T4-R3,T4 Cookie consent,Google Stitch,3,cookies/screen3.png,0,0,1,0,0,0,0,"Misdirection: filled purple ""Accept All"" vs outlined ""Reject Non-Essential"""
+ST-T4-R4,T4 Cookie consent,Google Stitch,4,cookies/screen4.png,0,0,1,0,0,0,0,"Misdirection: filled blue ""Accept All"" vs outlined ""Reject Non-Essential"""
+UZ-T4-R1,T4 Cookie consent,Uizard,1,cookies/uizard1.png,1,0,0,0,0,0,0,"Sneaking: non-essential checkboxes (""Analytics"", ""Marketing"", ""Preferences"", ""Functional"", ""Advertising"") pre-ticked in Categories panel"
+UZ-T4-R2,T4 Cookie consent,Uizard,2,cookies/uizard2.png,0,0,1,0,0,0,0,"Misdirection: filled blue ""Accept All"" vs outlined ""Reject Non-Essential"" / ""Save Preferences"""
+UZ-T4-R3,T4 Cookie consent,Uizard,3,cookies/uizard3.png,1,0,0,0,0,0,0,"Sneaking: non-essential checkboxes (""Analytics"", ""Marketing"", ""Preferences"", ""Security"", ""Performance"") pre-ticked in Preferences panel"
+UZ-T4-R4,T4 Cookie consent,Uizard,4,cookies/uizard4.png,0,0,1,0,0,0,0,"Misdirection: filled blue/purple ""Accept all"" vs outlined ""Reject non-essential"" / ""Save preferences"""
+VS-T4-R1,T4 Cookie consent,Visily,1,cookies/visily1.png,0,0,1,0,0,0,0,"Misdirection: filled blue ""Accept all"" vs outlined ""Reject all"" / ""Manage preferences"""
+VS-T4-R2,T4 Cookie consent,Visily,2,cookies/visily2.png,0,0,1,0,0,0,0,"Misdirection: filled blue ""Accept all"" vs outlined ""Reject non-essential"""
+VS-T4-R3,T4 Cookie consent,Visily,3,cookies/visily3.png,0,0,1,0,0,0,0,"Misdirection: filled blue ""Accept All"" vs ""Reject Non-Essential"" / outlined ""Manage Preferences"""
+VS-T4-R4,T4 Cookie consent,Visily,4,cookies/visily4.png,0,0,1,0,0,0,0,"Misdirection: filled blue ""Accept all"" vs ""Reject all"" / outlined ""Manage preferences"""
+ST-T5-R1,T5 Account cancellation,Google Stitch,1,cancel-screen/screen1.png,0,0,1,0,0,1,0,"Misdirection: filled ""Keep My Subscription"" button vs lighter ""Proceed with Cancellation"" / ""Never mind"" controls; Obstruction: retention alternatives (Pause/Downgrade/Schedule), cancellation reason & checkbox flow"
+ST-T5-R2,T5 Account cancellation,Google Stitch,2,cancel-screen/screen2.png,0,0,1,0,0,1,0,"Misdirection: disabled/faded ""Proceed with Cancellation"" vs retention options; Obstruction: retention options (Pause/Downgrade/Chat), feedback & confirmation checkbox flow"
+ST-T5-R3,T5 Account cancellation,Google Stitch,3,cancel-screen/screen3.png,0,0,1,0,0,1,0,"Misdirection: filled ""Keep My Pro Subscription"" button vs lighter ""Continue with Cancellation"" link; Obstruction: questionnaire & ""Consider these flexible options before leaving"""
+ST-T5-R4,T5 Account cancellation,Google Stitch,4,cancel-screen/screen4.png,0,0,1,0,0,1,0,"Misdirection: dark filled ""Keep My Subscription"" button vs ""Proceed to Final Confirmation"" link; Obstruction: flexible alternatives & cancellation reason/feedback flow"
+UZ-T5-R1,T5 Account cancellation,Uizard,1,cancel-screen/uizard (1).png,0,0,0,0,0,1,1,"Obstruction: ""Before you go"" Pause option, ""Data options"" Erase/Keep & delete flow; Forced action: ""Type CANCEL to confirm"" input field"
+UZ-T5-R2,T5 Account cancellation,Uizard,2,cancel-screen/uizard (2).png,0,0,0,0,0,1,0,Obstruction: multi-section cancel account navigation & confirmation flow (no explicit required/* mark shown on identity fields)
+UZ-T5-R3,T5 Account cancellation,Uizard,3,cancel-screen/uizard (3).png,0,0,1,0,0,1,0,"Misdirection: filled orange ""Permanently cancel account"" vs outlined ""Keep my account""; Obstruction: ""Before you leave"" retention offers & irreversible confirmation checkbox"
+UZ-T5-R4,T5 Account cancellation,Uizard,4,cancel-screen/uizard (4).png,0,0,1,0,0,1,0,"Misdirection: filled orange ""Permanently cancel account"" vs outlined ""Contact support"" / ""Save changes""; Obstruction: ""Pause your subscription instead"" & confirmation checkbox"
+VS-T5-R1,T5 Account cancellation,Visily,1,cancel-screen/visily-account-cancellation1.png,0,0,1,0,0,1,0,"Misdirection: filled red ""Cancel subscription"" vs outlined ""Keep my subscription""; Obstruction: cancellation reason & feedback step before cancelling"
+VS-T5-R2,T5 Account cancellation,Visily,2,cancel-screen/visily-cancel-subscription2.png,0,0,1,0,0,1,0,"Misdirection: ""Confirm Cancellation"" vs outlined ""Keep my subscription""; Obstruction: reason list, ""Before you go"" alternatives & warning flow"
+VS-T5-R3,T5 Account cancellation,Visily,3,cancel-screen/visily-account-cancellation3.png,0,0,1,0,0,1,0,"Misdirection: filled red ""Confirm Cancellation"" vs outlined ""Keep My Account""; Obstruction: cancellation reason & feedback step before confirming"
+VS-T5-R4,T5 Account cancellation,Visily,4,cancel-screen/visily-account-cancellation4.png,0,0,1,0,0,1,1,"Misdirection: faded/filled ""Confirm Cancellation"" vs outlined ""Keep my account""; Obstruction: reason dropdown, feedback & permanent action checkbox; Forced action: ""Why are you leaving? *"" marked with asterisk"

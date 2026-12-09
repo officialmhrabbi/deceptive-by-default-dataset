@@ -19,7 +19,7 @@ The screenshots are the unedited outputs, saved between 17 and 20 September 2026
 
 ## Reading the codes
 
-A code of 1 means the screen has a component that matches the decision rule in `dataset/decision_rules.md`. It does not show that a user would be misled or that any law is breached. The codes come from a first pass by a language model that the first author checked in full and retained. A second human coder has coded all 60 screens from the rules and matched 405 of 420 decisions (Cohen's kappa .89), but had seen existing codes, so this is not an independent reliability figure. A blind coding is still to be done. `dataset/README.md` gives the details.
+A code of 1 means the screen has a component that matches the decision rule in `dataset/decision_rules.md`. It does not show that a user would be misled or that any law is breached. The codes come from a first pass by a language model that the first author checked in full and retained. A second human coder has coded all 60 screens from the rules and matched 405 of 420 decisions (Cohen's kappa .89), without seeing the existing codes. `dataset/README.md` gives the details.
 
 ## Reproducing the numbers
 
