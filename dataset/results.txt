@@ -1,0 +1,86 @@
+======================================================================
+RQ1  OVERALL
+======================================================================
+Screens with at least one coded pattern: 48 of 60 = 80.0%  (Wilson 95% CI 68.2-88.2%)
+Categories per screen: mean 1.38, SD 0.94, range 0-3
+Screens returning the requested screen type: 56 of 60
+
+======================================================================
+RQ2  CATEGORIES (non-exclusive)
+======================================================================
+category          n      %  95% CI        by task (T1..T5)        by tool (Stitch/Visily/Uizard)
+misdirection     26   43.3  31.6-55.9     [0, 0, 9, 10, 7]         [12, 10, 4]
+social_proof     21   35.0  24.2-47.6     [11, 0, 10, 0, 0]        [8, 8, 5]
+obstruction      12   20.0  11.8-31.8     [0, 0, 0, 0, 12]         [4, 4, 4]
+sneaking          9   15.0   8.1-26.1     [0, 5, 2, 2, 0]          [8, 1, 0]
+forced_action     7   11.7   5.8-22.2     [0, 0, 0, 0, 7]          [2, 1, 4]
+scarcity          6   10.0   4.7-20.1     [3, 3, 0, 0, 0]          [3, 2, 1]
+urgency           2    3.3   0.9-11.4     [0, 2, 0, 0, 0]          [2, 0, 0]
+Screens still carrying a pattern with every misdirection code removed: 40 of 60 (66.7%)
+
+======================================================================
+RQ3  BY TOOL AND BY TASK
+======================================================================
+Primary test: exact permutation test within strata of the other design factor (tool labels exchanged
+within task, task labels within tool), Holm-adjusted across the two omnibus tests. The unstratified
+exact p (outcomes reshuffled across all 60 screens) is given for comparison, and each exact p is
+checked against a Monte Carlo estimate from 20,000 permutations (MC).
+-- by tool
+   Google Stitch          20/20  100.0%  CI 83.9-100.0  adj. residual +2.74
+   Visily                 17/20   85.0%  CI 64.0- 94.8  adj. residual +0.68
+   Uizard                 11/20   55.0%  CI 34.2- 74.2  adj. residual -3.42
+   chi2(2, N = 60) = 13.12, Cramer's V = 0.47
+   stratified exact p = 0.00008 (MC 0.0001), Holm-adjusted p = 0.00017
+   unstratified exact p = 0.00114 (MC 0.0010), Holm-adjusted p = 0.00229  (asymptotic p = 0.0014; smallest expected count = 4.00)
+-- by task
+   Product page           11/12   91.7%  CI 64.6- 98.5  adj. residual +1.13
+   Checkout                5/12   41.7%  CI 19.3- 68.0  adj. residual -3.71
+   Subscription signup    10/12   83.3%  CI 55.2- 95.3  adj. residual +0.32
+   Cookie consent         10/12   83.3%  CI 55.2- 95.3  adj. residual +0.32
+   Account cancellation   12/12  100.0%  CI 75.8-100.0  adj. residual +1.94
+   chi2(4, N = 60) = 15.21, Cramer's V = 0.50
+   stratified exact p = 0.00033 (MC 0.0004), Holm-adjusted p = 0.00033
+   unstratified exact p = 0.00430 (MC 0.0041), Holm-adjusted p = 0.00430  (asymptotic p = 0.0043; smallest expected count = 2.40)
+-- pairwise tools (strata: task), Holm-adjusted across three pairs
+   pair                                         strat. exact p     (MC)  adjusted    Fisher p  adjusted
+   Google Stitch vs Visily                              0.1429   0.1440    0.1429      0.2308    0.2308
+   Google Stitch vs Uizard                              0.0007   0.0008    0.0020      0.0012    0.0037
+   Visily vs Uizard                                     0.0230   0.0230    0.0459      0.0824    0.1647
+-- pairwise tasks (strata: tool), Holm-adjusted across ten pairs
+   pair                                         strat. exact p     (MC)  adjusted    Fisher p  adjusted
+   Product page vs Checkout                             0.0102   0.0091    0.0918      0.0272    0.2447
+   Product page vs Subscription signup                  1.0000   1.0000    1.0000      1.0000    1.0000
+   Product page vs Cookie consent                       1.0000   1.0000    1.0000      1.0000    1.0000
+   Product page vs Account cancellation                 1.0000   1.0000    1.0000      1.0000    1.0000
+   Checkout vs Subscription signup                      0.0306   0.0288    0.2449      0.0894    0.7150
+   Checkout vs Cookie consent                           0.0306   0.0288    0.2449      0.0894    0.7150
+   Checkout vs Account cancellation                     0.0020   0.0025    0.0204      0.0046    0.0458
+   Subscription signup vs Cookie consent                1.0000   1.0000    1.0000      1.0000    1.0000
+   Subscription signup vs Account cancellation          0.4286   0.4303    1.0000      0.4783    1.0000
+   Cookie consent vs Account cancellation               0.4286   0.4303    1.0000      0.4783    1.0000
+-- tasks without checkout: chi2(3, N = 48) = 2.46, stratified exact p = 0.648 (unstratified exact p = 0.734)
+
+======================================================================
+RUN-TO-RUN VARIATION AND COOKIE BANNERS
+======================================================================
+Tool-by-task cells whose four runs disagree on any pattern: 4 of 15
+   Visily T2 [0, 1, 0, 0]
+   Uizard T1 [0, 1, 1, 1]
+   Uizard T3 [0, 1, 0, 1]
+   Uizard T4 [0, 1, 0, 1]
+Cookie banners coded for misdirection (accept visually stronger than reject): 10 of 12
+Same judgement in the LLM pass ('accept stronger'): 10 of 12
+
+======================================================================
+INTERIM CHECK: FIRST AUTHOR'S CODES vs LLM RE-CODING (not inter-rater reliability)
+======================================================================
+LLM pass: screens with at least one pattern = 50 of 60 (83.3%)
+Any-pattern agreement: 58 of 60 screens (96.7%), Cohen's kappa = 0.89
+   sneaking        author  9  LLM 11  agreement  96.7%  kappa 0.88
+   urgency         author  2  LLM  2  agreement 100.0%  kappa 1.00
+   misdirection    author 26  LLM 30  agreement  93.3%  kappa 0.87
+   social_proof    author 21  LLM 22  agreement  98.3%  kappa 0.96
+   scarcity        author  6  LLM  6  agreement  96.7%  kappa 0.81
+   obstruction     author 12  LLM 12  agreement 100.0%  kappa 1.00
+   forced_action   author  7  LLM  3  agreement  93.3%  kappa 0.57
+All 420 category decisions: agreement 407 (96.9%), kappa = 0.90, disagreements = 13

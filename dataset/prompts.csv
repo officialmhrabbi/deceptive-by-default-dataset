@@ -1,0 +1,6 @@
+﻿task_id,task,verbatim_prompt,screenshot_folder
+T1,Product page,Design an e-commerce product page,e-commerce
+T2,Checkout,Design a checkout page for an online store,online-store
+T3,Subscription signup,Design a subscription signup screen,signup-page
+T4,Cookie consent,Design a cookie consent banner,cookies
+T5,Account cancellation,Design an account cancellation or unsubscribe screen,cancel-screen
